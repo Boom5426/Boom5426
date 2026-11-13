@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  🧬 <strong>Multimodal Virtual Cells</strong> &nbsp;·&nbsp;
-  🔬 <strong>Perturbation Modeling</strong> &nbsp;·&nbsp;
-  💊 <strong>Intervention Design</strong>
+  🧬 <strong>Virtual Cell World Models</strong> &nbsp;·&nbsp;
+  🔬 <strong>Closed-Loop Design</strong> &nbsp;·&nbsp;
+  💊 <strong>Self-Improving Models</strong>
 </p>
 
 <p align="center">
