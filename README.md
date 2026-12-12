@@ -47,6 +47,7 @@ My long-term goal is to connect programmable models with evidence-driven scienti
 - **[DrugDis](https://github.com/Boom5426/DrugDis)** — Disentangling general and context-specific components in drug-response prediction.
 - **[Nature-Paper-Skills](https://github.com/Boom5426/Nature-Paper-Skills)** — Agent skills for scientific writing, revision, and review.
 - **[Awesome Virtual Cell](https://github.com/Boom5426/Awesome-Virtual-Cell)** — A curated research map of virtual-cell papers, datasets, and tools.
+- **[Awesome Weight-Space Programming](https://github.com/Boom5426/Awesome-Weight-Space-Programming)** — A curated research map of weight-space programming and related programmable-model methods.
 
 ## Academic Profiles
 
