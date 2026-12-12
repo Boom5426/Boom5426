@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">Bo Li — Model Programming, Self-Evolving AI, and AI for Biology</title>
+  <desc id="desc">Academic profile banner for Bo Li, featuring Model Programming, Self-Evolving AI, and AI for Biology.</desc>
+  <rect width="1200" height="280" rx="18" fill="#F6F8FB"/>
+  <path d="M0 226 C210 190 390 270 600 224 S980 180 1200 222" fill="none" stroke="#E2E8EF" stroke-width="2"/>
+  <text x="66" y="56" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="3" fill="#758598">BO LI · RESEARCH</text>
+  <text x="66" y="122" font-family="Arial, sans-serif" font-size="43" font-weight="700" letter-spacing="1" fill="#263B50">MODEL PROGRAMMING</text>
+  <text x="68" y="164" font-family="Arial, sans-serif" font-size="21" font-weight="600" letter-spacing="1.2" fill="#65788B">SELF-EVOLVING AI  ·  AI FOR BIOLOGY</text>
+  <text x="68" y="214" font-family="Arial, sans-serif" font-size="16" fill="#7A8998">University of Macau  ·  National University of Singapore</text>
+  <g transform="translate(850 48)">
+    <rect x="0" y="0" width="260" height="48" rx="10" fill="#FFFFFF" stroke="#D8E1E9"/>
+    <rect x="0" y="0" width="5" height="48" rx="2" fill="#6F8EAD"/>
+    <text x="24" y="30" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#486681">Executable programs</text>
+    <path d="M130 53 V76 M124 70 L130 76 L136 70" fill="none" stroke="#9AA8B5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="0" y="82" width="260" height="48" rx="10" fill="#FFFFFF" stroke="#D8E1E9"/>
+    <rect x="0" y="82" width="5" height="48" rx="2" fill="#8A7AA8"/>
+    <text x="24" y="112" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#66577F">Verified model updates</text>
+    <path d="M130 135 V158 M124 152 L130 158 L136 152" fill="none" stroke="#9AA8B5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="0" y="164" width="260" height="48" rx="10" fill="#FFFFFF" stroke="#D8E1E9"/>
+    <rect x="0" y="164" width="5" height="48" rx="2" fill="#6D968D"/>
+    <text x="24" y="194" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#4E766D">Scientific discovery</text>
+  </g>
+</svg>
