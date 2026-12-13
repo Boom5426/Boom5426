@@ -16,15 +16,3 @@
   <a href="./WeChat.png">WeChat</a>
 </p>
 
-## Research Vision
-
-I study how AI can learn from interacting with the external world—and turn new evidence into **lasting, transferable improvements in its own capabilities**. My research connects **Model Programming** with **Closed-Loop Discovery**, using multimodal virtual cells as the first scientific testbed and exploring broader applications beyond biology.
-
-The envisioned loop is **MODEL → DISCOVER → EVOLVE**:
-
-- **MODEL:** Represent the current state and context, and reason about the effects of candidate actions.
-- **DISCOVER:** Choose and execute interventions under goals and constraints, using prediction-based optimization, retrieval, ranking, or direct design to obtain new evidence.
-- **EVOLVE:** Identify capability gaps from the evidence, program changes to model weights, modules, or routing, and independently verify that new skills transfer and previous skills persist.
-
-Three connected research questions guide this agenda: **Can model programs install durable skills? Can AI learn to improve models more effectively? Do verified model improvements lead to better decisions in subsequent experiments?** A fully self-evolving closed-loop system is a research goal, not an established result.
-
