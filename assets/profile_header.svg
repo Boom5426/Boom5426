@@ -1,23 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
-  <title id="title">Bo Li — Model Programming, Self-Evolving AI, and AI for Biology</title>
-  <desc id="desc">Academic profile banner for Bo Li, featuring Model Programming, Self-Evolving AI, and AI for Biology.</desc>
-  <rect width="1200" height="280" rx="18" fill="#F6F8FB"/>
-  <path d="M0 226 C210 190 390 270 600 224 S980 180 1200 222" fill="none" stroke="#E2E8EF" stroke-width="2"/>
-  <text x="66" y="56" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="3" fill="#758598">BO LI · RESEARCH</text>
-  <text x="66" y="122" font-family="Arial, sans-serif" font-size="43" font-weight="700" letter-spacing="1" fill="#263B50">MODEL PROGRAMMING</text>
-  <text x="68" y="164" font-family="Arial, sans-serif" font-size="21" font-weight="600" letter-spacing="1.2" fill="#65788B">SELF-EVOLVING AI  ·  AI FOR BIOLOGY</text>
-  <text x="68" y="214" font-family="Arial, sans-serif" font-size="16" fill="#7A8998">University of Macau  ·  National University of Singapore</text>
-  <g transform="translate(850 48)">
-    <rect x="0" y="0" width="260" height="48" rx="10" fill="#FFFFFF" stroke="#D8E1E9"/>
-    <rect x="0" y="0" width="5" height="48" rx="2" fill="#6F8EAD"/>
-    <text x="24" y="30" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#486681">Executable programs</text>
-    <path d="M130 53 V76 M124 70 L130 76 L136 70" fill="none" stroke="#9AA8B5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-    <rect x="0" y="82" width="260" height="48" rx="10" fill="#FFFFFF" stroke="#D8E1E9"/>
-    <rect x="0" y="82" width="5" height="48" rx="2" fill="#8A7AA8"/>
-    <text x="24" y="112" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#66577F">Verified model updates</text>
-    <path d="M130 135 V158 M124 152 L130 158 L136 152" fill="none" stroke="#9AA8B5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-    <rect x="0" y="164" width="260" height="48" rx="10" fill="#FFFFFF" stroke="#D8E1E9"/>
-    <rect x="0" y="164" width="5" height="48" rx="2" fill="#6D968D"/>
-    <text x="24" y="194" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#4E766D">Scientific discovery</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="bannerTitle bannerDesc">
+  <title id="bannerTitle">Bo Li — Self-Evolving AI</title>
+  <desc id="bannerDesc">Research on Self-Evolving AI through Model Programming and Closed-Loop Discovery, with a small Model to Discover to Evolve feedback diagram.</desc>
+  <defs>
+    <marker id="linkArrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#8597A8"/></marker>
+    <marker id="loopArrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#957EAE"/></marker>
+  </defs>
+  <rect width="1200" height="280" rx="16" fill="#F8FAFC"/>
+  <path d="M40 245H1160" stroke="#E4EAF1" stroke-width="1.5"/>
+  <text x="55" y="56" font-family="Arial, sans-serif" font-size="15" letter-spacing="2.5" font-weight="700" fill="#74859A">BO LI · RESEARCH VISION</text>
+  <text x="55" y="116" font-family="Arial, sans-serif" font-size="51" font-weight="720" fill="#24384D">SELF-EVOLVING AI</text>
+  <text x="57" y="161" font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="#526A80">Through Model Programming and</text>
+  <text x="57" y="189" font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="#526A80">Closed-Loop Discovery</text>
+  <text x="57" y="231" font-family="Arial, sans-serif" font-size="16" fill="#7A8997">University of Macau  ·  National University of Singapore</text>
+  <rect x="786" y="53" width="324" height="49" rx="11" fill="#E6F0F9" stroke="#B9CCDE"/>
+  <rect x="786" y="121" width="324" height="49" rx="11" fill="#E2F3EE" stroke="#B1D6CC"/>
+  <rect x="786" y="189" width="324" height="49" rx="11" fill="#F0E8F7" stroke="#D1C1E2"/>
+  <text x="816" y="85" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#52779C">MODEL</text>
+  <text x="816" y="153" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#428E81">DISCOVER</text>
+  <text x="816" y="221" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#806A9F">EVOLVE</text>
+  <text x="945" y="84" font-family="Arial, sans-serif" font-size="15" fill="#687B8C">Capabilities</text>
+  <text x="945" y="152" font-family="Arial, sans-serif" font-size="15" fill="#687B8C">New evidence</text>
+  <text x="945" y="220" font-family="Arial, sans-serif" font-size="15" fill="#687B8C">Verified updates</text>
+  <path d="M949 103V116" fill="none" stroke="#8597A8" stroke-width="2" marker-end="url(#linkArrow)"/>
+  <path d="M949 171V184" fill="none" stroke="#8597A8" stroke-width="2" marker-end="url(#linkArrow)"/>
+  <path d="M1110 211H1141V77H1116" fill="none" stroke="#957EAE" stroke-dasharray="6 5" stroke-width="1.8" marker-end="url(#loopArrow)"/>
 </svg>
