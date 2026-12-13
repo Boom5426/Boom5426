@@ -28,17 +28,3 @@ The envisioned loop is **MODEL → DISCOVER → EVOLVE**:
 
 Three connected research questions guide this agenda: **Can model programs install durable skills? Can AI learn to improve models more effectively? Do verified model improvements lead to better decisions in subsequent experiments?** A fully self-evolving closed-loop system is a research goal, not an established result.
 
-## Selected Research & Open-Source Projects
-
-- **[WeightCode](https://github.com/Gen-Verse/WeightCode)** — Executable weight-space programs for installing and reusing model capabilities.
-- **[VCDesign](https://github.com/Boom5426/VCDesign)** — Finite-budget intervention design and decision-aligned evaluation.
-- **[MVCBench](https://qsong-github.github.io/MVCBench/)** — Benchmarking multimodal virtual-cell predictions under distribution shifts.
-- **[PhenoProfiler](https://phenoprofiler.org/)** — End-to-end cellular phenotypic profiling from microscopy.
-- **[SpaIM](https://github.com/QSong-github/SpaIM)** — Spatial transcriptomics imputation from single-cell references.
-- **[PertResolve](https://github.com/Boom5426/PertResolve)** — Measurement-resolution limits in fine-grained perturbation prediction.
-- **[DrugDis](https://github.com/Boom5426/DrugDis)** — General and context-specific drug-response effects.
-- **[Nature-Paper-Skills](https://github.com/Boom5426/Nature-Paper-Skills)** — Agent skills for scientific writing and review.
-- **[Awesome Virtual Cell](https://github.com/Boom5426/Awesome-Virtual-Cell)** — Curated virtual-cell research resources.
-- **[Awesome Weight-Space Programming](https://github.com/Boom5426/Awesome-Weight-Space-Programming)** — Research map of programmable models.
-
-For publications, research details, and updates, see my **[academic homepage](https://boom5426.github.io/)**.
