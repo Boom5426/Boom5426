@@ -16,10 +16,3 @@
   <a href="./WeChat.png">💬 WeChat</a>
 </p>
 
-
-
----
-
-## License
-
-This repository's [MITNC-1.0 license](LICENSE) applies only to original material authored by Bo Li (GitHub: `Boom5426`) for which he holds the relevant copyright and authority to license it. Upstream and third-party code, papers, datasets, figures, images, community contributions, and coauthor-owned material are excluded and retain their applicable terms.
